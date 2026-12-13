@@ -18,13 +18,13 @@ Selon la valeur de `r`, la population se stabilise, se répète (période 2, 4, 
 
 ## Contenu
 
-| Dossier | Contenu | Auteur |
-|---|---|---|
-| `01_simulation_de_base` | Première version : évolution de la population, effet papillon, diagramme de bifurcation | Taha EL AZRI |
-| `02_regimes_et_bifurcation` | Détection automatique du régime (stable, périodique, chaos), seuils de doublement de période, bifurcation en couleur | Taha EL AZRI |
-| `03_precision_numerique` | Comparaison des calculs en float32, float64 et longdouble | [à compléter] |
-| `04_prediction_ia` | Un réseau de neurones peut-il prévoir la suite ? Comparaison avec l'exposant de Lyapunov | Rayan BOUTOUAR |
-| `05_chiffrement_image` | Chiffrer une image avec la suite logistique (application de l'effet papillon) | Taha EL AZRI |
+| Dossier | Contenu |
+|---|---|
+| `01_simulation_de_base` | Première version : évolution de la population, effet papillon, diagramme de bifurcation |
+| `02_regimes_et_bifurcation` | Détection automatique du régime (stable, périodique, chaos), seuils de doublement de période, bifurcation en couleur |
+| `03_precision_numerique` | Comparaison des calculs en float32, float64 et longdouble |
+| `04_prediction_ia` | Un réseau de neurones peut-il prévoir la suite ? Comparaison avec l'exposant de Lyapunov |
+| `05_chiffrement_image` | Chiffrer une image avec la suite logistique (application de l'effet papillon) |
 
 ## Lancer le code
 
